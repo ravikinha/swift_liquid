@@ -1,0 +1,26 @@
+name: swift_liquid
+description: Liquid UI animations and effects for Flutter - iOS-style fluid interactions with spring physics, drag gestures, and beautiful modals.
+version: 1.0.0
+homepage: https://swiftflutter.com/swiftliquid
+repository: https://github.com/ravikinha/swift_liquid
+issue_tracker: https://github.com/ravikinha/swift_liquid/issues
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  swift_animations: ^1.2.0
+  screen_corner_radius: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+# Package configuration
+flutter:
+  # This package does not use any assets
+

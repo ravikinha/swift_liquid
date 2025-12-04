@@ -1,0 +1,25 @@
+# Build files
+build/
+example/build/
+*.dill
+*.dill.track.dill
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Documentation (keep only essential)
+DEVELOPER_IMPROVEMENTS.md
+IMPLEMENTATION_PLAN.md
+INTEGRATION_SUMMARY.md
+NAMING_RATIONALE.md
+PERFORMANCE_ANALYSIS.md
+POPULARITY_ANALYSIS.md
+RENAMING_COMPLETE.md
+RENAMING_PLAN.md
+
